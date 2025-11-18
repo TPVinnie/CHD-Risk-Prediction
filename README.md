@@ -1,5 +1,4 @@
 # 🏥 NHIS 2024 CHD Prediction System
-**Take-Home Assessment - Senior Data Science Engineering**
 
 
 ## **Prepared by: Vincent Techo, PhD** 🩺📊🤖
@@ -74,8 +73,8 @@ clarify-dse-take-home/
 
 ### 1. Clone Repository branch
 ```bash
-git clone git clone -b vincent-dse-take-home git@github.com:TPVinnie/clarify-dse-take-home.git
-cd clarify-dse-take-home
+git clone https://github.com/TPVinnie/CHD-Risk-Prediction.git
+cd CHD-Risk-Prediction
 ```
 
 ### 2. Create virtual environment
@@ -519,22 +518,17 @@ See `requirements.txt` for complete list.
 ## 👤 Author
 
 **Dr. Vncent Techo**
-- Email: techovip@gmail.com
+- Email: tpvinnie@gmail.com
 - LinkedIn: www.linkedin.com/in/techo
 - GitHub: github.com/TPVinnie
 
----
-
-## 📝 License
-
-This project is submitted as part of Clarify Health's take-home assessment.
 
 ---
 
 ## 🙏 Acknowledgments
 
 - CDC for providing NHIS 2024 public use data
-- Clarify Health for the opportunity to work on this assessment
+- Clarify Health for the opportunity to work on this project
 - Open-source community for excellent ML/data tools
 
 ---
@@ -554,5 +548,5 @@ This project is submitted as part of Clarify Health's take-home assessment.
 ## 📞 Contact
 
 For questions or clarifications, please contact:
-- Email: techovip@gmail.com
+- Email: tpvinnie@gmail.com
 - GitHub Issues: [Project Issues]
