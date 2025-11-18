@@ -1,0 +1,73 @@
+2025-11-05 13:29:14,585 - INFO - ============================================================
+2025-11-05 13:29:14,586 - INFO - Starting NHIS 2024 ETL Pipeline
+2025-11-05 13:29:14,586 - INFO - ============================================================
+2025-11-05 13:29:14,700 - INFO - Database 'nhis_2024' already exists
+2025-11-05 13:29:14,736 - INFO - Database engine created successfully
+2025-11-05 13:29:14,737 - INFO - Loading data from data/adult_24.csv
+2025-11-05 13:29:22,224 - INFO - Data loaded: 32629 rows, 630 columns
+2025-11-05 13:29:22,359 - INFO - Memory usage: 159.28 MB
+2025-11-05 13:29:22,360 - INFO - Optimizing data types...
+2025-11-05 13:29:23,731 - INFO - Optimized memory usage: 58.91 MB
+2025-11-05 13:29:23,731 - INFO - Creating database tables...
+2025-11-05 13:29:23,794 - INFO - Dropped existing table if present
+2025-11-05 13:29:23,795 - INFO - Loading 32629 rows into PostgreSQL (this may take 2-5 minutes)...
+2025-11-05 13:31:52,708 - INFO - Progress: 14.3% (5000/32629 rows)
+2025-11-05 13:33:58,734 - INFO - Progress: 28.6% (10000/32629 rows)
+2025-11-05 13:36:08,168 - INFO - Progress: 42.9% (15000/32629 rows)
+2025-11-05 13:38:01,819 - INFO - Progress: 57.1% (20000/32629 rows)
+2025-11-05 13:40:16,527 - INFO - Progress: 71.4% (25000/32629 rows)
+2025-11-05 13:42:21,146 - INFO - Progress: 85.7% (30000/32629 rows)
+2025-11-05 13:43:20,065 - INFO - Progress: 100.0% (32629/32629 rows)
+2025-11-05 13:43:20,065 - INFO - Data loaded into nhis_adult_2024 table
+2025-11-05 13:43:20,068 - INFO - Creating indexes...
+2025-11-05 13:43:21,683 - WARNING - Index creation skipped: (psycopg2.errors.UndefinedColumn) column "FMX" does not exist
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_fmx ON nhis_adult_2024("FMX")]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-11-05 13:43:21,684 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_chdev_a ON nhis_adult_2024("CHDEV_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,685 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_age ON nhis_adult_2024("AGEP_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,686 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_sex ON nhis_adult_2024("SEX_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,687 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_region ON nhis_adult_2024("REGION")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,688 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_health_status ON nhis_adult_2024("PHSTAT_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,689 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_diabetes ON nhis_adult_2024("DIBEV_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,690 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_hypertension ON nhis_adult_2024("HYPEV_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,690 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_age_sex ON nhis_adult_2024("AGEP_A", "SEX_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,691 - WARNING - Index creation skipped: (psycopg2.errors.InFailedSqlTransaction) current transaction is aborted, commands ignored until end of transaction block
+
+[SQL: CREATE INDEX IF NOT EXISTS idx_region_age ON nhis_adult_2024("REGION", "AGEP_A")]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-11-05 13:43:21,691 - INFO - Successfully created 1 indexes
+2025-11-05 13:43:21,691 - INFO - Creating summary statistics table...
+2025-11-05 13:43:21,694 - INFO - Summary statistics table created
+2025-11-05 13:43:21,694 - INFO - Validating data...
+2025-11-05 13:43:21,997 - INFO - Validation Results:
+2025-11-05 13:43:21,997 - INFO -   total_records: 32629
+2025-11-05 13:43:21,998 - INFO -   null_check_target: 0
+2025-11-05 13:43:21,998 - INFO -   unique_households: 32629
+2025-11-05 13:43:21,998 - INFO - ============================================================
+2025-11-05 13:43:21,999 - INFO - ETL Pipeline Completed Successfully in 847.41 seconds
+2025-11-05 13:43:22,000 - INFO - ============================================================

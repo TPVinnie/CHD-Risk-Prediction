@@ -1,0 +1,22 @@
+{
+    "model_name": "Gradient Boosting",
+    "training_date": "2025-10-30T23:56:49.499900",
+    "metrics": {
+        "accuracy": 0.8660741648789457,
+        "f1_score": 0.3448275862068965,
+        "roc_auc": 0.8646408539501718
+    },
+    "features": [
+        "agep_a",
+        "sex_a",
+        "region",
+        "dibev_a",
+        "hypev_a",
+        "phstat_a",
+        "smkcigst_a",
+        "educp_a",
+        "notcov_a",
+        "hispallp_a",
+        "raceallp_a"
+    ]
+}

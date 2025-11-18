@@ -1,0 +1,22 @@
+{
+    "model_name": "Logistic Regression",
+    "training_date": "2025-11-05T08:13:39.144371",
+    "metrics": {
+        "accuracy": 0.7601900091939933,
+        "f1_score": 0.30227374052608114,
+        "roc_auc": 0.8595463001496959
+    },
+    "features": [
+        "agep_a",
+        "sex_a",
+        "region",
+        "dibev_a",
+        "hypev_a",
+        "phstat_a",
+        "smkcigst_a",
+        "educp_a",
+        "notcov_a",
+        "hispallp_a",
+        "raceallp_a"
+    ]
+}

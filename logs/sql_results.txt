@@ -1,0 +1,93 @@
+    metric     | value 
+---------------+-------
+ Total Records | 32629
+ Total Columns |   630
+(2 rows)
+
+ chd_status | count | percentage 
+------------+-------+------------
+          1 |  2110 |       6.47
+          2 | 30406 |      93.19
+          7 |    26 |       0.08
+          9 |    87 |       0.27
+(4 rows)
+
+ age_group | count | chd_prevalence_pct 
+-----------+-------+--------------------
+ 18-29     |  4086 |               0.47
+ 30-39     |  5270 |               0.61
+ 40-49     |  4545 |               1.03
+ 50-59     |  4750 |               3.81
+ 60-69     |  6218 |               8.36
+ 70+       |  7760 |              16.89
+(6 rows)
+
+   sex   | count | percentage | chd_prevalence_pct 
+---------+-------+------------+--------------------
+ Male    | 14985 |      45.93 |               8.26
+ Female  | 17639 |      54.06 |               4.94
+ Unknown |     3 |       0.01 |               0.00
+ Unknown |     2 |       0.01 |               0.00
+(4 rows)
+
+  region   | count | percentage | chd_prevalence_pct 
+-----------+-------+------------+--------------------
+ Northeast |  5178 |      15.87 |               6.93
+ Midwest   |  7492 |      22.96 |               6.93
+ South     | 11815 |      36.21 |               6.90
+ West      |  8144 |      24.96 |               5.12
+(4 rows)
+
+ health_status | count | percentage | chd_prevalence_pct 
+---------------+-------+------------+--------------------
+ Excellent     |  6302 |      19.31 |               1.13
+ Very Good     | 10919 |      33.46 |               3.09
+ Good          | 10037 |      30.76 |               7.11
+ Fair          |  4147 |      12.71 |              15.94
+ Poor          |  1208 |       3.70 |              26.90
+ Unknown       |     9 |       0.03 |              11.11
+ Unknown       |     7 |       0.02 |              14.29
+(7 rows)
+
+       condition        | count | prevalence_pct 
+------------------------+-------+----------------
+ Hypertension           | 12263 |          37.58
+ Asthma                 |  4809 |          14.74
+ Diabetes               |  3709 |          11.37
+ Coronary Heart Disease |  2110 |           6.47
+(4 rows)
+
+ num_chronic_conditions | count | percentage 
+------------------------+-------+------------
+                      0 | 16352 |      50.11
+                      1 | 10959 |      33.59
+                      2 |  4156 |      12.74
+                      3 |  1028 |       3.15
+                      4 |   134 |       0.41
+(5 rows)
+
+    comorbidity     | count | pct_of_chd_patients 
+--------------------+-------+---------------------
+ CHD & Diabetes     |   667 |               31.61
+ CHD & Hypertension |  1625 |               77.01
+(2 rows)
+
+ age_category | total_count | chd_count | chd_prevalence_pct | diabetes_pct | hypertension_pct 
+--------------+-------------+-----------+--------------------+--------------+------------------
+ 40-59        |        9295 |       228 |               2.45 |         9.93 |            32.24
+ 60+          |       13978 |      1831 |              13.10 |        18.52 |            59.06
+ Under 40     |        9356 |        51 |               0.55 |         2.11 |            10.80
+(3 rows)
+
+           metric            | chd_positive | chd_negative 
+-----------------------------+--------------+--------------
+ Mean Age                    |        71.15 |        52.17
+ Diabetes Prevalence (%)     |         2.05 |         9.28
+ Hypertension Prevalence (%) |         5.00 |        32.51
+(3 rows)
+
+ total_respondents | chd_cases | chd_prevalence_pct | avg_age | male_count | female_count 
+-------------------+-----------+--------------------+---------+------------+--------------
+             32629 |      2110 |               6.47 |    53.5 |      14985 |        17639
+(1 row)
+
